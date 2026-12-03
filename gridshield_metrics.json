@@ -1,0 +1,71 @@
+{
+  "sizing": {
+    "full_hogar": {
+      "p_unit_kw": 2.0,
+      "pcs_kw": 240.0,
+      "pcs_kva": 266.7,
+      "useful_kwh": 960.0,
+      "nominal_kwh": 1185.2,
+      "lce_kg": 948.1,
+      "installed_usd_per_kwh": 317.5,
+      "capex_usd": 376296.0,
+      "packs_usd": 104296.0,
+      "cells_usd": 68741.0,
+      "bos_usd": 272000.0,
+      "packs_share_pct": 27.7
+    },
+    "modo_esencial": {
+      "p_unit_kw": 0.5,
+      "pcs_kw": 60.0,
+      "pcs_kva": 66.7,
+      "useful_kwh": 240.0,
+      "nominal_kwh": 296.3,
+      "lce_kg": 237.0,
+      "installed_usd_per_kwh": 317.5,
+      "capex_usd": 94074.0,
+      "packs_usd": 26074.0,
+      "cells_usd": 17185.0,
+      "bos_usd": 68000.0,
+      "packs_share_pct": 27.7
+    },
+    "capex_reduction_pct": 75.0
+  },
+  "heatwave_24h": {
+    "ambient_peak_c": 40.5,
+    "baseline_peak_kw": 318.0,
+    "baseline_peak_pct_useful": 113.6,
+    "phase1_peak_kw": 286.0,
+    "phase1_peak_pct_useful": 102.1,
+    "gridshield_peak_kw": 240.0,
+    "gridshield_peak_pct_useful": 85.7,
+    "baseline_peak_top_oil_c": 92.7,
+    "baseline_peak_hotspot_c": 116.9,
+    "phase1_peak_hotspot_c": 102.5,
+    "gridshield_peak_top_oil_c": 77.1,
+    "gridshield_peak_hotspot_c": 93.8,
+    "hotspot_reduction_c": 23.1,
+    "baseline_f_aa_eq": 0.236,
+    "phase1_f_aa_eq": 0.065,
+    "gridshield_f_aa_eq": 0.035,
+    "aging_reduction_pct": 85.2,
+    "bess_shave_peak_kw": 46.0,
+    "bess_shave_dc_kwh": 113.9,
+    "shave_soc_used_pct": 38.5
+  },
+  "islanding": {
+    "full_reserve_autonomy_h": 4.0,
+    "post_peak_shave_autonomy_h": 2.29,
+    "dc_draw_kw": 66.67
+  },
+  "main_tie_main_failure": {
+    "neighbor_pre_kw": 266.0,
+    "combined_kw": 584.0,
+    "neighbor_overload_pct": 208.6
+  },
+  "phased_capex_usd": {
+    "phase1_passive_shedding": 2800.0,
+    "phase2_caps_second_life_40kwh": 14200.0,
+    "phase3_modo_esencial_296kwh": 94074.0,
+    "full_hogar_1185kwh": 376296.0
+  }
+}
